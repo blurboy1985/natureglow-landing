@@ -1,0 +1,91 @@
+<!-- Pure CSS Product Images -->
+<div class="css-product-image">
+    <style>
+        .css-product-image {
+            width: 100%;
+            max-width: 500px;
+            height: 500px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8eb 100%);
+            border-radius: 15px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            animation: floatImage 4s ease-in-out infinite;
+        }
+        
+        @keyframes floatImage {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .css-product-image::before {
+            content: '';
+            position: absolute;
+            inset: -20%;
+            background:
+                radial-gradient(circle at 30% 40%, rgba(76, 175, 80, 0.15) 0%, transparent 60%),
+                radial-gradient(circle at 70% 60%, rgba(255, 152, 0, 0.15) 0%, transparent 60%);
+            animation: rotateBackground 20s linear infinite;
+        }
+        
+        @keyframes rotateBackground {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .css-product-image span {
+            font-size: 8rem;
+            z-index: 2;
+            animation: bounce 2s ease-in-out infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        .css-product-image p {
+            margin-top: 30px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #333;
+            z-index: 2;
+            text-align: center;
+        }
+        
+        .css-product-image .badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #4CAF50;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            z-index: 3;
+        }
+        
+        .css-product-image .price-tag {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #4CAF50;
+            z-index: 3;
+        }
+    </style>
+    <div class="css-product-image">
+        <span>🌿</span>
+        <div class="badge">Best Seller</div>
+        <p>NatureGlow Ultimate<br>Bundle</p>
+        <div class="price-tag">$89.99</div>
+    </div>
+</div>

@@ -1,0 +1,11 @@
+.mini-logo {
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4CAF50;
+  font-size: 24px;
+}
+.mini-logo::before {
+  content: "🌿";
+}
